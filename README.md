@@ -8,6 +8,7 @@ Personal learning workspace for MIT 6.006, CLRS, and deliberate Python software-
 - `src/dsa/`: reusable implementations, organized by topic.
 - `tests/`: correctness, edge cases and eventually property-based tests.
 - `exercises/`: independent problem solving (MIT 6.006, CLRS, interview practice).
+- [Design patterns notes](notes/design-patterns/README.md) and [practice exercises](exercises/design-patterns/README.md): learn abstractions by comparing solutions to concrete design problems.
 - `benchmarks/`: empirical time and memory measurements.
 - `applications/`: small, non-proprietary applied examples.
 
