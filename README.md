@@ -5,6 +5,7 @@ Personal learning workspace for MIT 6.006, CLRS, and deliberate Python software-
 ## Layout
 
 - `notes/`: lecture notes, invariants, correctness arguments and complexity analysis. Start with `notes/template.md`.
+- [Problem-first prelessons](notes/prelessons/README.md): motivating problems, constraint changes and reading targets before formal instruction.
 - `src/dsa/`: reusable implementations, organized by topic.
 - `tests/`: correctness, edge cases and eventually property-based tests.
 - `exercises/`: independent problem solving (MIT 6.006, CLRS, interview practice).
@@ -24,7 +25,7 @@ python -m ruff check .
 
 ## Learning workflow
 
-1. Study the problem, assumptions and algorithm.
+1. Start with a prelesson: investigate the problem and limitations of a simple approach before consulting MIT notes or CLRS. Study the formal algorithm once the motivating need is clear.
 2. Attempt the implementation and correctness/complexity reasoning independently.
 3. Test edge cases; compare with a trusted reference where applicable.
 4. Use AI for review, debugging help and additional tests after the initial attempt.
