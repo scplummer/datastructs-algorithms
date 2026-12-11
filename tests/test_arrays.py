@@ -17,3 +17,10 @@ def test_build_dynamic_array():
     array.build([0, 1])
     assert array.A == [0, 1, None, None]
     assert len(array) == 2
+
+def test_insert_at_dynamic_array():
+    array = DynamicArraySeq() 
+    array.build([0, 1])
+    array.insert_at(2, 2)
+    assert array.A == [0, 1, 2, None]
+    assert len(array) == 3

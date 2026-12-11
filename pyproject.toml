@@ -7,6 +7,9 @@ name = "dsa-learning"
 version = "0.1.0"
 description = "Personal data structures and algorithms practice"
 requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.14.4",
+]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "hypothesis>=6", "ruff>=0.9"]
